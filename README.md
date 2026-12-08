@@ -1,7 +1,13 @@
 <div align="center">
-genuinepins
-<br><br>
-interested in C++ / C# 
-<br><br>
-currently working on 
+
+genuinepin
+
+💻 Interests
+
+C++ · C# · Xbox 360 Modding
+
+⚙️ Currently working on
+
+[Xbox 360 Tools]
+
 </div>
