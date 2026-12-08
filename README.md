@@ -2,7 +2,7 @@
 
  **genuinepin**
 
-**💻 Interests**
+**💻 Interested in**
 
 C++ · C# · Xbox 360 Modding
 
