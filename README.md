@@ -1,12 +1,12 @@
 <div align="center">
 
-genuinepin
+**genuinepin**
 
-💻 Interests
+**💻 Interests**
 
 C++ · C# · Xbox 360 Modding
 
-⚙️ Currently working on
+**⚙️ Currently working on**
 
 [Xbox 360 Tools]
 
