@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>**genuinepin**</h1>
+**genuinepin**
 
 **💻 Interests**
 
